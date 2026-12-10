@@ -44,22 +44,6 @@ Release 里直接带 Linux 包：`TuneKuo-*-all.deb`（依赖系统 python3/vlc�
 
 > 已知差异：Linux 上系统媒体键（▶⏸ ⏮ ⏭）暂时不可用（要额外的 MPRIS/D-Bus 支持）；界面字体自动挑系统里有的（Noto Sans CJK / 文泉驿）。
 
-## 构建
-
-**Android**：Android Studio 打开项目直接 Run，或命令行 `./gradlew assembleDebug`（首次会自动下载 Gradle 8.9）。版本号只有一个来源：仓库根 `VERSION`，Gradle 按 `major*10000 + minor*100 + patch` 换算 versionCode。APK 输出：`app/build/outputs/apk/debug/app-debug.apk`。
-
-**Windows**：
-
-```powershell
-cd desktop
-pip install -r requirements.txt
-powershell -ExecutionPolicy Bypass -File build.ps1
-```
-
-`build.ps1` 会自动下载 64 位 VLC 解码库，打包出免安装目录 `dist/TuneKuo/`。想做成安装程序再跑 `python scripts/make_installer.py`（需先安装 Inno Setup 6）。
-
-**CI**：打 tag 时 GitHub Actions 自动构建三端——Android APK、Linux deb/AppImage、Windows zip/安装程序（Windows 包由 CI 自动构建并上传到 Release）。
-
 ## 环境（Android）
 
 - Kotlin / minSdk 24 / targetSdk 34
