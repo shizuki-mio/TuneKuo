@@ -1,6 +1,6 @@
 # 更新日志
 
-本文件按版本记录主要变化，详细说明和下载见 [Releases](https://github.com/nianmenyikuo/TuneKuo/releases)。
+本文件按版本记录主要变化，详细说明和下载见 [Releases](https://github.com/shizuki-mio/TuneKuo/releases)。
 
 ## [1.1.1] - 2026-12-02
 
@@ -104,15 +104,15 @@
 
 - 首个版本：全格式播放、四种播放模式、锁屏与通知栏控制、封面与歌词、搜索、深色 UI。
 
-[1.1.1]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.1.1
-[1.1.0]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.1.0
-[1.0.9]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.9
-[1.0.8]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.8
-[1.0.7]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.7
-[1.0.6]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.6
-[1.0.5]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.5
-[1.0.4]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.4
-[1.0.3]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.3
-[1.0.2]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.2
-[1.0.1]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.1
-[1.0.0]: https://github.com/nianmenyikuo/TuneKuo/releases/tag/v1.0.0
+[1.1.1]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.1.1
+[1.1.0]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.1.0
+[1.0.9]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.9
+[1.0.8]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.8
+[1.0.7]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.7
+[1.0.6]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.6
+[1.0.5]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.5
+[1.0.4]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.4
+[1.0.3]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.3
+[1.0.2]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.2
+[1.0.1]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.1
+[1.0.0]: https://github.com/shizuki-mio/TuneKuo/releases/tag/v1.0.0

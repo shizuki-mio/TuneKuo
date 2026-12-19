@@ -4,8 +4,8 @@
 
 ## 报告问题
 
-- 先搜一下 [已有 Issue](https://github.com/nianmenyikuo/TuneKuo/issues)，避免重复。
-- 用仓库自带的模板提交：[Bug 报告](https://github.com/nianmenyikuo/TuneKuo/issues/new?template=bug_report.md) / [功能建议](https://github.com/nianmenyikuo/TuneKuo/issues/new?template=feature_request.md)。
+- 先搜一下 [已有 Issue](https://github.com/shizuki-mio/TuneKuo/issues)，避免重复。
+- 用仓库自带的模板提交：[Bug 报告](https://github.com/shizuki-mio/TuneKuo/issues/new?template=bug_report.md) / [功能建议](https://github.com/shizuki-mio/TuneKuo/issues/new?template=feature_request.md)。
 - 写清楚：手机型号或电脑系统、TuneKuo 版本（设置页里能看到）、复现步骤、期望结果和实际结果。
 - 播放相关的问题请附上音频格式；崩溃请附 `adb logcat` 输出。电脑端日志位置：Windows 在 `%APPDATA%\TuneKuo\logs\tunekuo.log`，Linux 在 `~/.config/TuneKuo/logs/tunekuo.log`。
 - 安全漏洞不要公开提 Issue，按 [SECURITY.md](SECURITY.md) 私下报告。

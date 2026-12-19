@@ -4,7 +4,7 @@ import os
 import sys
 
 APP_NAME = "TuneKuo"
-FEEDBACK_URL = "https://github.com/nianmenyikuo/TuneKuo/issues/new/choose"
+FEEDBACK_URL = "https://github.com/shizuki-mio/TuneKuo/issues/new/choose"
 
 
 def _roots() -> list:

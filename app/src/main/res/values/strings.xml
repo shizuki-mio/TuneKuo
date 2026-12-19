@@ -27,7 +27,7 @@
     <string name="settings_feedback">Bug 与更新意见反馈</string>
     <string name="back">← 返回</string>
     <string name="version_fmt">TuneKuo %1$s</string>
-    <string name="feedback_url" translatable="false">https://github.com/nianmenyikuo/TuneKuo/issues/new/choose</string>
+    <string name="feedback_url" translatable="false">https://github.com/shizuki-mio/TuneKuo/issues/new/choose</string>
 
     <string name="lang_zh" translatable="false">汉语</string>
     <string name="lang_en" translatable="false">English</string>

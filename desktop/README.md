@@ -30,7 +30,7 @@ Windows 与 Linux **共用同一份源码**，只有少数几处按平台分支�
 
 **方式一：安装程序（推荐）**
 
-从 [发布页](https://github.com/nianmenyikuo/TuneKuo/releases) 下载 `TuneKuo-Setup-*.exe` 双击安装：
+从 [发布页](https://github.com/shizuki-mio/TuneKuo/releases) 下载 `TuneKuo-Setup-*.exe` 双击安装：
 
 1. 向导里选「为所有用户安装」或「仅为我安装」
 2. 附加任务默认勾选：创建桌面快捷方式、注册为音频播放器候选（可取消）
@@ -194,6 +194,6 @@ desktop\（仓库里的 desktop\ 目录；Windows 与 Linux 同一份代码）
 - 纯本地播放器：不联网、不上传、没有账号，全部数据只在你机器上（曲库记忆与语言选择在 `%APPDATA%\TuneKuo\state.json`，Linux 上是 `~/.config/TuneKuo/state.json`；联网获取歌曲信息只在你主动点了菜单那一项时才发请求）。
 - Windows 上只写 `HKCU`（当前用户）注册表，不请求管理员权限；Linux 上只写 `~/.local`，不需要 root。
 - Linux 的 `.deb` 与 AppImage 由 GitHub Actions 在 Ubuntu 上构建（本机没有 Linux 环境），
-  构建日志与产物在 [Actions](https://github.com/nianmenyikuo/TuneKuo/actions) 里可查。
+  构建日志与产物在 [Actions](https://github.com/shizuki-mio/TuneKuo/actions) 里可查。
 - 与安卓版 TuneKuo 共享同一套 UI 设计，代码各自独立。
-- Bug 与建议 → [提交 Issue](https://github.com/nianmenyikuo/TuneKuo/issues/new/choose)（设置页里也有直达链接）。
+- Bug 与建议 → [提交 Issue](https://github.com/shizuki-mio/TuneKuo/issues/new/choose)（设置页里也有直达链接）。

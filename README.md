@@ -25,7 +25,7 @@
 
 电脑端是独立的 Python + libVLC + tkinter 实现（源码在 `desktop/` 目录，Windows 与 Linux 共用同一份代码）。
 
-- **下载安装**：见 [最新发布页](https://github.com/nianmenyikuo/TuneKuo/releases)，下载 `TuneKuo-Setup-*.exe` 双击安装（中文向导，安装包内自带解码引擎，无需另装 VLC）
+- **下载安装**：见 [最新发布页](https://github.com/shizuki-mio/TuneKuo/releases)，下载 `TuneKuo-Setup-*.exe` 双击安装（中文向导，安装包内自带解码引擎，无需另装 VLC）
 - **可设为默认播放器**：安装时勾选「注册为音频播放器」，装完在 系统设置 → 应用 → 默认应用 里把音频文件关联到 TuneKuo
 - **出错看日志**：设置页的「打开日志文件」直接打开日志（Windows 在 `%APPDATA%/TuneKuo/logs/`，Linux 在 `~/.config/TuneKuo/logs/`）
 
@@ -54,7 +54,7 @@ Release 里直接带 Linux 包：`TuneKuo-*-all.deb`（依赖系统 python3/vlc�
 - 两端版本号都取自仓库根 `VERSION`，不用手改
 - 32 位与 64 位 ABI 均支持（armeabi-v7a + arm64-v8a）
 - 杜比 TrueHD/AC-3 码流解码播放正常
-- 遇到 bug 或有功能建议 → [提交 Issue](https://github.com/nianmenyikuo/TuneKuo/issues/new/choose)（App 内设置页也有直达链接）
+- 遇到 bug 或有功能建议 → [提交 Issue](https://github.com/shizuki-mio/TuneKuo/issues/new/choose)（App 内设置页也有直达链接）
 
 ## License
 

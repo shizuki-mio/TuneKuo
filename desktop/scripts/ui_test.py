@@ -351,7 +351,7 @@ finally:
 print("反馈链接    :", opened, "| version.FEEDBACK_URL =", version.FEEDBACK_URL)
 if opened != [version.FEEDBACK_URL]:
     errors.append(f"反馈链接不对: {opened}")
-if version.FEEDBACK_URL != "https://github.com/nianmenyikuo/TuneKuo/issues/new/choose":
+if version.FEEDBACK_URL != "https://github.com/shizuki-mio/TuneKuo/issues/new/choose":
     errors.append(f"反馈链接地址不对: {version.FEEDBACK_URL}")
 
 with open(STATE_PATH, encoding="utf-8") as fp:

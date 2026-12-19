@@ -13,7 +13,7 @@
 
 发现安全问题时**请不要公开提 Issue**，改用 GitHub 的私密报告渠道：
 
-- 打开仓库的 [Security Advisories](https://github.com/nianmenyikuo/TuneKuo/security/advisories/new) 提交私密报告。
+- 打开仓库的 [Security Advisories](https://github.com/shizuki-mio/TuneKuo/security/advisories/new) 提交私密报告。
 
 报告里尽量写清楚：
 

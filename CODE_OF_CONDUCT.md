@@ -36,7 +36,7 @@
 
 ## 报告与处理
 
-如遇骚扰或其他不可接受的行为，请通过 GitHub 私下联系维护者 [@nianmenyikuo](https://github.com/nianmenyikuo) 报告。所有投诉都会被及时、公正地审查和调查。
+如遇骚扰或其他不可接受的行为，请通过 GitHub 私下联系维护者 [@shizuki-mio](https://github.com/shizuki-mio) 报告。所有投诉都会被及时、公正地审查和调查。
 
 维护者必须尊重报告人的隐私与安全。
 
