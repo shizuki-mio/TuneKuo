@@ -55,3 +55,7 @@ Release 里直接带 Linux 包：`TuneKuo-*-all.deb`（依赖系统 python3/vlc�
 - 32 位与 64 位 ABI 均支持（armeabi-v7a + arm64-v8a）
 - 杜比 TrueHD/AC-3 码流解码播放正常
 - 遇到 bug 或有功能建议 → [提交 Issue](https://github.com/nianmenyikuo/TuneKuo/issues/new/choose)（App 内设置页也有直达链接）
+
+## License
+
+本项目基于 MIT 许可证开源，见 [LICENSE](LICENSE)。
